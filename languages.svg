@@ -34,40 +34,40 @@
   </g>
 
   
-    <!-- TypeScript: 44.1% -->
+    <!-- TypeScript: 42.6% -->
     <g transform="translate(0, 56)">
       <text x="25" y="10" class="lang-name">TypeScript</text>
       <rect x="125" y="1" width="250" height="9" rx="4.5" fill="#21262d"/>
-      <rect x="125" y="1" width="110" height="9" rx="4.5" fill="#3178c6" filter="url(#neonLangGlow)"/>
-      <text x="390" y="10" class="lang-pct">44.1%</text>
+      <rect x="125" y="1" width="106" height="9" rx="4.5" fill="#3178c6" filter="url(#neonLangGlow)"/>
+      <text x="390" y="10" class="lang-pct">42.6%</text>
     </g>
-    <!-- JavaScript: 22.4% -->
+    <!-- JavaScript: 23.0% -->
     <g transform="translate(0, 79)">
       <text x="25" y="10" class="lang-name">JavaScript</text>
       <rect x="125" y="1" width="250" height="9" rx="4.5" fill="#21262d"/>
-      <rect x="125" y="1" width="56" height="9" rx="4.5" fill="#f1e05a" filter="url(#neonLangGlow)"/>
-      <text x="390" y="10" class="lang-pct">22.4%</text>
+      <rect x="125" y="1" width="57" height="9" rx="4.5" fill="#f1e05a" filter="url(#neonLangGlow)"/>
+      <text x="390" y="10" class="lang-pct">23.0%</text>
     </g>
-    <!-- Dart: 21.0% -->
+    <!-- Dart: 21.6% -->
     <g transform="translate(0, 102)">
       <text x="25" y="10" class="lang-name">Dart</text>
       <rect x="125" y="1" width="250" height="9" rx="4.5" fill="#21262d"/>
-      <rect x="125" y="1" width="52" height="9" rx="4.5" fill="#00B4AB" filter="url(#neonLangGlow)"/>
-      <text x="390" y="10" class="lang-pct">21.0%</text>
+      <rect x="125" y="1" width="54" height="9" rx="4.5" fill="#00B4AB" filter="url(#neonLangGlow)"/>
+      <text x="390" y="10" class="lang-pct">21.6%</text>
     </g>
-    <!-- HTML: 5.4% -->
+    <!-- HTML: 5.5% -->
     <g transform="translate(0, 125)">
       <text x="25" y="10" class="lang-name">HTML</text>
       <rect x="125" y="1" width="250" height="9" rx="4.5" fill="#21262d"/>
       <rect x="125" y="1" width="13" height="9" rx="4.5" fill="#e34c26" filter="url(#neonLangGlow)"/>
-      <text x="390" y="10" class="lang-pct">5.4%</text>
+      <text x="390" y="10" class="lang-pct">5.5%</text>
     </g>
-    <!-- CSS: 3.6% -->
+    <!-- CSS: 3.7% -->
     <g transform="translate(0, 148)">
       <text x="25" y="10" class="lang-name">CSS</text>
       <rect x="125" y="1" width="250" height="9" rx="4.5" fill="#21262d"/>
       <rect x="125" y="1" width="9" height="9" rx="4.5" fill="#663399" filter="url(#neonLangGlow)"/>
-      <text x="390" y="10" class="lang-pct">3.6%</text>
+      <text x="390" y="10" class="lang-pct">3.7%</text>
     </g>
     <!-- Other: 3.5% -->
     <g transform="translate(0, 171)">
